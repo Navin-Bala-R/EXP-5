@@ -1,5 +1,3 @@
-<img width="859" height="471" alt="image" src="https://github.com/user-attachments/assets/5a2a1d88-40fa-4efc-a81b-2f79fc7e05cd" /># EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
-
 | **Name:** | Navin Bala r| **Reg. No.:** | 26007292|
 |---|---|---|---|
 | **Date:** | 14/11/2026| **Batch / Section:** | |
